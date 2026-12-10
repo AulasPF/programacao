@@ -43,9 +43,6 @@ void processaPixeis(unsigned char *pixeis, int largura, int altura,
       /* >>> Alterar aqui os valores de azul, verde e vermelho <<< */
       /* (para já, ficam inalterados) */
 
-      int media = (azul+verde+vermelho)/3;
-      azul = vermelho = verde = media; 
-
       /* Guardar as novas cores no píxel */
       pixeis[i]     = azul;
       pixeis[i + 1] = verde;
